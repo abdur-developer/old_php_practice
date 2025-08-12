@@ -1,0 +1,16 @@
+.tablestyle
+{
+	font-family: sans-serif;
+	color: #4a4a4a;
+	line-height: 1.5;
+	border-collapse: collapse;
+	text-align:center;
+	background:white;
+	font-size: 16px;
+}
+.tablestyle th, .tablestyle tr td
+{
+	border:1px solid #cbbdbd;
+	padding: 4px 8px;
+	color:black;
+}
